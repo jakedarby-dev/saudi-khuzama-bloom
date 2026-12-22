@@ -11,7 +11,7 @@ Interactive Khuzama loupes scene for the desktop Khuzama collection section of t
 
 ## Use
 
-Webflow loads `dist/khuzama-embed-v1.js` as a hosted page script, pinned to a commit on jsDelivr. The loader finds the other files relative to its own URL, adds the canvas behind the Khuzama collection overlay on desktop, and loads `bloom-v1.js` only after Khuzama is selected.
+Webflow loads `dist/khuzama-embed-v2.js (v1 is kept for the earlier pinned version)` as a hosted page script, pinned to a commit on jsDelivr. The loader finds the other files relative to its own URL, adds the canvas behind the Khuzama collection overlay on desktop, and loads `bloom-v1.js` only after Khuzama is selected.
 
 
 The Webflow page sets `window.__BLOOM_BASE` to
