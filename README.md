@@ -8,11 +8,12 @@ Interactive Khuzama loupes scene for the desktop Khuzama collection section of t
 - `dist/models/frame-01-lavender.glb`: the Khuzama frame and loupes model.
 - `dist/models/frame-02-green.glb`: the Kingdom frame and loupes model.
 - `dist/backgrounds/khuzama-dunes.jpg` and `dist/backgrounds/sand-dunes.jpg`: the lavender and sand dunes backdrops, resized to 2560px wide.
+- `dist/posters/`: Kingdom and Khuzama poster images, shown on desktop while each scene loads.
 - `dist/textures/`: the Sadu pattern and scope decal textures.
 
 ## Use
 
-Webflow loads `dist/saudi-collection-embed-v3.js (earlier loaders are kept for pinned versions)` as a hosted page script, pinned to a commit on jsDelivr. The loader finds the other files relative to its own URL, adds a canvas behind the Khuzama and Kingdom collection overlays on desktop (lavender frame on lavender dunes, green frame on sand dunes), and loads `bloom-v1.js` only after a frame is selected.
+Webflow loads `dist/saudi-collection-embed-v4.js (earlier loaders are kept for pinned versions)` as a hosted page script, pinned to a commit on jsDelivr. The loader finds the other files relative to its own URL, adds a canvas behind the Khuzama and Kingdom collection overlays on desktop (lavender frame on lavender dunes, green frame on sand dunes), and loads `bloom-v1.js` only after a frame is selected.
 
 
 The Webflow page sets `window.__BLOOM_BASE` to
